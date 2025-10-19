@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gemini Healthcare Ai Chatbot</title>
+    <link rel="stylesheet" href="../CSS/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+</head>
+<body>
+    <!-- Header Greeting -->
+    <header class="header">
+        <h2 class="title">Hello, there</h2>
+        <h4 class="subtitle">I'm a medical asisstant, how can I support you today?</h4>
+
+        <ul class="suggestion-list">
+            <li class="suggestion">
+                <h4 class="text"><b>What is My Diagnosis?</b> <br/> The doctor will state the official medical name of your condition, provide a brief explanation of that in short explain its severity and prognosis and structure </h4>
+                <span class="icon material-symbols-outlined">draw</span>
+            </li>
+
+            <li class="suggestion">
+                <h4 class="text"><b>What is Medication?</b> <br/> The doctor will explain the drug's purpose, detail common and serious side effects, and give specific instructions on dosage in short, it should be taken</h4>
+                <span class="icon material-symbols-outlined">polyline</span>
+            </li>
+
+            <li class="suggestion">
+                <h4 class="text"><b>Why Lifestyle Change?</b> <br> Doctor will give actionable advice specific to your condition and general well-being, focusing on things like in short info, being perfect life changes</h4>
+                <span class="icon material-symbols-outlined">slide_library</span>
+            </li>
+
+            <li class="suggestion">
+                <h4 class="text"><b>Why Need Procedure?</b> <br> The doctor will clarify the reason for the test like confirm a diagnosis, monitor a condition, describe the procedure, used to guide the next steps in short</h4>
+                <span class=" icon material-symbols-outlined">ink_highlighter_move</span>
+            </li>
+        </ul>
+        <p class="info-class">The five most common categories of questions humans ask doctors, classifications above.</p>
+    </header>
+
+    <!-- Chat Ai -->
+     <div class="chat-list">
+        <!-- <div class="message outgoing">
+            <div class="message-content">
+                <img src="../Picture/customer-medical-service-icon-nurse-support-assistance-sign-h-hospital-avatar-health-care-department-aid-doctor-77435521.webp" alt="Ai asist" class="avatar">
+                <p class="text">Hello! How can I assist you today?</p>
+            </div>
+        </div> 
+        <div class="message incoming">
+            <div class="message-content">
+                <img src="../Picture/Google-Gemini-Logo-Transparent-thumb-removebg-preview.png" alt="User" class="avatar">
+                <p class="text">Hi! I have a headache and a fever. What should I do?</p>
+            </div>
+            <span class="icon material-symbols-outlined">content_copy</span>
+        </div> -->
+
+        <!-- <div class="message incoming loading">
+            <div class="message-content">
+                <img src="../Picture/Google-Gemini-Logo-Transparent-thumb-removebg-preview.png" alt="User" class="avatar">
+                <p class="text">Hi! I have a headache and a fever. What should I do?</p>
+
+                <div class="loading-indicator">
+                    <div class="loading-bar"></div>
+                    <div class="loading-bar"></div>
+                    <div class="loading-bar"></div>
+                </div>
+            </div>
+            <span class="icon material-symbols-outlined">content_copy</span>
+        </div> -->
+        
+     </div>
+
+    <!-- Typing Area -->
+    <div class="typing-area">
+        <form action="#" class="typing-form">
+            <div class="input-wrapper">
+                <input type="text" placeholder="Enter a prompt here" class="typing-input" required>
+                <button class="icon material-symbols-outlined">send</button>
+            </div>
+
+            <div class="action-buttons">
+                <button id="toggle-theme-button" class="icon material-symbols-outlined">light_mode</button>
+                <button id="delete-chat-button" class="icon material-symbols-outlined">delete</button>
+            </div>
+        </form>
+
+        <p class="disclaimer-text">AI chatbot for research purposes only, seek the advice of a qualified healthcare professional for any medical concerns.</p>
+    </div>
+</body>
+<script src="../JavaScript/chatai.js"></script>
+</html>
